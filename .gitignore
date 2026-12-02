@@ -1,0 +1,36 @@
+
+# Java / Spring Boot
+**/target/
+*.class
+*.jar
+*.war
+*.log
+
+# React / Node
+**/node_modules/
+**/dist/
+**/.vite/
+
+# IDE
+.idea/
+*.iml
+.classpath
+.project
+.settings/
+.sts4-cache/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+application-local.properties
+application-secret.properties
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE workspace
+.metadata/
+.vscode/

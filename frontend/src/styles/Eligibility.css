@@ -1,0 +1,264 @@
+
+.eligibility-page {
+    min-height: 100vh;
+    padding: 42px 5%;
+    background: #f4eee4;
+    color: #241c1a;
+    font-family: Arial, sans-serif;
+}
+
+.eligibility-header h1 {
+    font-size: 32px;
+    margin: 8px 0;
+}
+
+.eligibility-header > p:last-child {
+    color: #817a72;
+    font-size: 14px;
+}
+
+.eligibility-eyebrow {
+    color: #68745a;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 1.4px;
+}
+
+.eligibility-intro {
+    display: flex;
+    align-items: center;
+    gap: 17px;
+    background: #19332d;
+    color: #fffcf7;
+    padding: 24px;
+    border-radius: 13px;
+    margin: 30px 0 22px;
+}
+
+.eligibility-intro-icon {
+    width: 48px;
+    height: 48px;
+    display: grid;
+    place-items: center;
+    border-radius: 12px;
+    background: #315047;
+    color: #a5c879;
+    flex-shrink: 0;
+}
+
+.eligibility-intro h2 {
+    font-size: 19px;
+    margin: 0 0 7px;
+}
+
+.eligibility-intro p {
+    color: #d0d9d2;
+    font-size: 13px;
+    line-height: 1.6;
+    margin: 0;
+}
+
+.eligibility-form {
+    max-width: 850px;
+    display: grid;
+    gap: 22px;
+    padding: 28px;
+    background: #fffcf7;
+    border: 1px solid #e9e1d6;
+    border-radius: 13px;
+}
+
+.eligibility-form label {
+    display: grid;
+    gap: 9px;
+}
+
+.eligibility-form label span {
+    font-size: 14px;
+    font-weight: 700;
+}
+
+.eligibility-form textarea {
+    width: 100%;
+    resize: vertical;
+    padding: 14px;
+    border: 1px solid #e3dbd0;
+    border-radius: 8px;
+    background: white;
+    color: #241c1a;
+    font: inherit;
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+.eligibility-form textarea:focus {
+    outline: 2px solid #a5c879;
+    border-color: transparent;
+}
+
+.eligibility-form small {
+    color: #817a72;
+    font-size: 12px;
+}
+
+.eligibility-button {
+    justify-self: start;
+    display: flex;
+    align-items: center;
+    gap: 9px;
+    padding: 13px 19px;
+    border: none;
+    border-radius: 8px;
+    background: #19332d;
+    color: white;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.eligibility-button:hover {
+    background: #315047;
+}
+
+.eligibility-button:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+.eligibility-error {
+    color: #b33b3b;
+    background: #fff0ed;
+    padding: 12px;
+    border-radius: 8px;
+}
+
+.eligibility-result {
+    max-width: 850px;
+    margin-top: 25px;
+    padding: 27px;
+    background: #fffcf7;
+    border: 1px solid #e9e1d6;
+    border-radius: 13px;
+}
+
+.result-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+}
+
+.result-heading h2 {
+    margin: 8px 0;
+    font-size: 21px;
+}
+
+.match-score {
+    display: grid;
+    text-align: center;
+    color: #315047;
+}
+
+.match-score strong {
+    font-size: 30px;
+}
+
+.match-score span {
+    font-size: 11px;
+    color: #817a72;
+}
+
+.match-track {
+    height: 10px;
+    border-radius: 20px;
+    background: #e9e5dc;
+    overflow: hidden;
+    margin: 20px 0;
+}
+
+.match-fill {
+    height: 100%;
+    background: #8da96d;
+    border-radius: 20px;
+    transition: width 0.4s ease;
+}
+
+.result-summary {
+    display: flex;
+    gap: 35px;
+    padding: 15px 0 23px;
+    border-bottom: 1px solid #eee8de;
+}
+
+.result-summary div {
+    display: grid;
+    gap: 5px;
+}
+
+.result-summary strong {
+    font-size: 22px;
+    color: #19332d;
+}
+
+.result-summary span {
+    font-size: 12px;
+    color: #817a72;
+}
+
+.skill-result-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 16px;
+    margin-top: 22px;
+}
+
+.skill-result-card {
+    padding: 18px;
+    border: 1px solid #e9e1d6;
+    border-radius: 10px;
+}
+
+.skill-result-card h3 {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 14px;
+    margin: 0 0 16px;
+}
+
+.skill-result-card p {
+    color: #817a72;
+    font-size: 13px;
+}
+
+.skill-chip {
+    display: inline-block;
+    padding: 7px 10px;
+    margin: 0 6px 7px 0;
+    border-radius: 20px;
+    font-size: 12px;
+}
+
+.skill-chip.matched {
+    background: #e6eddf;
+    color: #315047;
+}
+
+.skill-chip.missing {
+    background: #f4e2dd;
+    color: #984c40;
+}
+
+@media (max-width: 600px) {
+    .eligibility-page {
+        padding: 25px 16px;
+    }
+
+    .eligibility-form,
+    .eligibility-result {
+        padding: 19px;
+    }
+
+    .skill-result-grid {
+        grid-template-columns: 1fr;
+    }
+}
