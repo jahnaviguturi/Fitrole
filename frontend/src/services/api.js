@@ -1,7 +1,7 @@
 import axios from "axios";
 
 const api = axios.create({
-    baseURL: "http://localhost:8080/api",
+    baseURL: `${import.meta.env.VITE_API_BASE_URL}/api`,
     headers: {
         "Content-Type": "application/json"
     }
@@ -9,9 +9,9 @@ const api = axios.create({
 
 api.interceptors.request.use((config) => {
     const isLoginRequest = config.url === "/auth/login";
-    const isReqisterRequest = config.url === "/auth/register";
+    const isRegisterRequest = config.url === "/auth/register";
 
-    if (!isLoginRequest && !isReqisterRequest) {
+    if (!isLoginRequest && !isRegisterRequest) {
         const token = localStorage.getItem("token");
 
         if (token) {
