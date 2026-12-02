@@ -73,7 +73,7 @@ public class SecurityConfig {
 		
 		CorsConfiguration configuration = new CorsConfiguration();
 		
-		configuration.setAllowedOrigins(List.of("http://localhost:5173", "https://fitrole.vercel.app"));
+		configuration.setAllowedOrigins(List.of("http://localhost:5173", "https://fitrole.vercel.app", "https://fitrole-4ea0lbokv-g-ranga-lalitha-jahnavis-projects.vercel.app"));
 		
 		configuration.setAllowedMethods(List.of("GET", "POST", "PUT", "PATCH", "DELETE", "OPTIONS"));
 		
